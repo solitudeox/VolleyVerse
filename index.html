@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VolleyVerse — Світ Волейболу</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <a href="#home" class="nav-logo">🏐 VolleyVerse</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">Про гру</a></li>
+      <li><a href="#rules">Правила</a></li>
+      <li><a href="#positions">Позиції</a></li>
+      <li><a href="#types">Види</a></li>
+      <li><a href="#legends">Легенди</a></li>
+    </ul>
+    <button class="burger" id="burger">☰</button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="ball-anim" id="ballAnim"></div>
+      <div class="hero-grid"></div>
+    </div>
+    <div class="hero-inner">
+      <span class="hero-tag">— Офіційний спорт 220+ країн —</span>
+      <h1 class="hero-title">VOLLEY<br/><span>VERSE</span></h1>
+      <p class="hero-sub">Динаміка. Командний дух. Перемога.<br/>Усе про найкрасивішу гру з м'ячем.</p>
+      <div class="hero-btns">
+        <a href="#about" class="btn btn--primary">Дізнатись більше</a>
+        <a href="#rules" class="btn btn--outline">Правила гри</a>
+      </div>
+    </div>
+    <div class="hero-counter">
+      <div class="hc-item"><span class="hc-num" data-target="220">0</span><span class="hc-label">Країн ФІВБ</span></div>
+      <div class="hc-item"><span class="hc-num" data-target="800">0</span><span class="hc-label">Млн гравців</span></div>
+      <div class="hc-item"><span class="hc-num" data-target="6">0</span><span class="hc-label">Гравців у команді</span></div>
+      <div class="hc-item"><span class="hc-num" data-target="1895">0</span><span class="hc-label">Рік заснування</span></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="split">
+        <div class="split-text">
+          <span class="label-tag">Про волейбол</span>
+          <h2>Гра, що<br/>об'єднує світ</h2>
+          <p>Волейбол — командна спортивна гра, у якій дві команди по 6 гравців змагаються на майданчику, розділеному сіткою. Мета — відправити м'яч на бік суперника так, щоб він торкнувся підлоги.</p>
+          <p>Гру винайшов <strong>Вільям Морган</strong> у 1895 році в США. У 1964 році волейбол став олімпійським видом спорту та з тих пір не полишає Ігор.</p>
+          <div class="about-tags">
+            <span class="tag">🏆 Олімпійський спорт</span>
+            <span class="tag">🌍 ФІВБ з 1947</span>
+            <span class="tag">⚡ 6 на 6</span>
+          </div>
+        </div>
+        <div class="split-visual">
+          <div class="court-diagram">
+            <div class="court-inner">
+              <div class="court-net"></div>
+              <div class="court-label top">Команда A</div>
+              <div class="court-label bot">Команда B</div>
+              <div class="court-ball">🏐</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RULES -->
+  <section class="section section--alt" id="rules">
+    <div class="container">
+      <div class="section-head center">
+        <span class="label-tag">Основні правила</span>
+        <h2>Як грати у волейбол</h2>
+      </div>
+      <div class="rules-grid" id="rulesGrid"></div>
+    </div>
+  </section>
+
+  <!-- POSITIONS -->
+  <section class="section" id="positions">
+    <div class="container">
+      <div class="section-head center">
+        <span class="label-tag">Команда</span>
+        <h2>Позиції гравців</h2>
+      </div>
+      <div class="positions-grid" id="posGrid"></div>
+    </div>
+  </section>
+
+  <!-- TYPES -->
+  <section class="section section--dark" id="types">
+    <div class="container">
+      <div class="section-head center">
+        <span class="label-tag light">Види волейболу</span>
+        <h2 class="light">Знайди свій формат</h2>
+      </div>
+      <div class="types-grid" id="typesGrid"></div>
+    </div>
+  </section>
+
+  <!-- LEGENDS -->
+  <section class="section" id="legends">
+    <div class="container">
+      <div class="section-head center">
+        <span class="label-tag">Зірки спорту</span>
+        <h2>Легенди волейболу</h2>
+      </div>
+      <div class="legends-grid" id="legendsGrid"></div>
+    </div>
+  </section>
+
+  <!-- QUIZ -->
+  <section class="section section--alt" id="quiz">
+    <div class="container">
+      <div class="section-head center">
+        <span class="label-tag">Перевір себе</span>
+        <h2>Волейбольна вікторина</h2>
+      </div>
+      <div class="quiz-box" id="quizBox"></div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-logo">🏐 VolleyVerse</div>
+      <p class="footer-text">Сайт створено в навчальних цілях.<br/>Волейбол — це більше ніж спорт.</p>
+      <div class="footer-links">
+        <a href="#home">Головна</a>
+        <a href="#rules">Правила</a>
+        <a href="#positions">Позиції</a>
+        <a href="#types">Види</a>
+      </div>
+      <p class="footer-copy">© 2025 VolleyVerse</p>
+    </div>
+  </footer>
+
+  <button class="scroll-top" id="scrollTop">↑</button>
+  <script src="script.js"></script>
+</body>
+</html>
